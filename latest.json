@@ -1,19 +1,14 @@
 {
- "version": "0.4.4",
+ "version": "0.4.6",
  "news": [
-  "A loading screen with a bar instead of a black screen at the start",
-  "New game: Thin Crust",
-  "Names over heroes no longer cover the buttons",
-  "Fixed: a crash that could happen when closing Swage"
+  "Footman Frenzy: no more first person by accident",
+  "Placing towers on a phone: move the view, then press one big button",
+  "Clearer game pages that fit the phone, bigger letters and buttons",
+  "New: Hush, Before the Bell, Friends in High Places, a second Kiln and Kite map"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.4/Swage-0.4.4-android.apk",
-  "size": 79693793,
-  "sha256": "6c7c19fe504d7fb59e90d9685fdf19c96ecfe9a031dec37db28e1ad25219611b"
- },
- "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.4/Swage-0.4.4-windows.zip",
-  "size": 91658529,
-  "sha256": "972245c3d2318f60beabaf51ca4cca7cb4a89c4c73bfb6ce3a903f825bb56e5f"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-android.apk",
+  "size": 81168783,
+  "sha256": "cdf1654022a72dff591a21878bed7c1e8c65cdd4b35bc574e614a244ebc98d5d"
  }
 }
