@@ -46,21 +46,21 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.4.23
+### Experimental: Swage 0.4.24
 25 December 2026
 
 **Newer and less tested, so things may be broken. Online play does not work with it**, because the server runs the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.4.23 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.23/Swage-0.4.23-android.apk)
+#### [Get Swage 0.4.24 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.24/Swage-0.4.24-android.apk)
 79 MB
 
-#### [Get Swage 0.4.23 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.23/Swage-0.4.23-windows.zip)
+#### [Get Swage 0.4.24 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.24/Swage-0.4.24-windows.zip)
 91 MB
 
 New in it:
-- After a match a few sentences tell how it went, and the moment that decided it plays again
-- Giants walk through small folk, so idle soldiers no longer plug a gate
+- Fixed: a big fight no longer turns the ground solid black
+- Groundswell has a third place, A New Land: a fresh map each time, and its number brings it back
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
