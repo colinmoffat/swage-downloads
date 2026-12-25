@@ -10,5 +10,10 @@
   "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-android.apk",
   "size": 81168783,
   "sha256": "cdf1654022a72dff591a21878bed7c1e8c65cdd4b35bc574e614a244ebc98d5d"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-windows.zip",
+  "size": 93157272,
+  "sha256": "26f9da5917c8348dbe3a2a1fc2b89b83aaa363ca879df70aa90cc5c8f3a128c1"
  }
 }

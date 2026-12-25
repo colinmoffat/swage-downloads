@@ -6,6 +6,9 @@
 ## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-android.apk)
 81 MB
 
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-windows.zip)
+93 MB
+
 ### New in this version
 - Footman Frenzy: no more first person by accident
 - Placing towers on a phone: move the view, then press one big button
