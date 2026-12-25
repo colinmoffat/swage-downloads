@@ -1,0 +1,18 @@
+{
+ "version": "0.4.24",
+ "day": "2026-12-25",
+ "news": [
+  "Fixed: a big fight no longer turns the ground solid black",
+  "Groundswell has a third place, A New Land: a fresh map each time, and its number brings it back"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.24/Swage-0.4.24-android.apk",
+  "size": 79441552,
+  "sha256": "86bf32b31a5a01e8eb615e78dd3ea37d82476eb259831f8dfbf1e1aa01d5eb83"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.24/Swage-0.4.24-windows.zip",
+  "size": 90993311,
+  "sha256": "62cac0f8345d279417ebc54ab5361c93b12ef09ea4e5a7f8329cf10cdf95ba41"
+ }
+}
