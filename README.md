@@ -62,6 +62,5 @@ Going back: Android does not put an older version over a newer one. You keep the
 New in it:
 - After a match a few sentences tell how it went, and the moment that decided it plays again
 - Giants walk through small folk, so idle soldiers no longer plug a gate
-- A match by turns or a story now comes out right when two people go first at once
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
