@@ -1,19 +1,19 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.15
+# Swage 0.4.17
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.15/Swage-0.4.15-android.apk)
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.17/Swage-0.4.17-android.apk)
 80 MB
 
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.15/Swage-0.4.15-windows.zip)
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.17/Swage-0.4.17-windows.zip)
 90 MB
 
 ### New in this version
-- Going on with a match by turns no longer closes the game
-- New game: Even Keel, where every fighter has a weight and your raft sinks under them
-- Make a game: Escape now keeps unsaved work, and more about a unit can be changed
-- No Vacancy: the four guilds are now evenly matched
+- Good Neighbours is now Goat on Seven
+- Groundswell opens on the four castles
+- Fixed a cause of stutter in online matches
+- Even Keel: hired fighters step aboard, a raft carries twelve, and the shop says what each does
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.
