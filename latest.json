@@ -1,17 +1,19 @@
 {
- "version": "0.4.19",
+ "version": "0.4.20",
  "news": [
-  "Fixed: on a phone Swage could sit at Unpacking the games for minutes and never get past it",
-  "Otherwise the same as 0.4.18"
+  "Fixed: in an online match one player could press buttons for another",
+  "A crowd at the door, very quick taps or a broken game no longer spoil a match for the others",
+  "A phone shows its menus after at most 20 seconds of unpacking, and models are built a third faster",
+  "Even Keel online uses about a sixth of the data"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.19/Swage-0.4.19-android.apk",
-  "size": 78780058,
-  "sha256": "2d22cd230423181ecf85a35feef6d6934ec40d8308baaa716d69f775a79e0590"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.20/Swage-0.4.20-android.apk",
+  "size": 78837402,
+  "sha256": "2d6a05c2ad544acd6e343deb1dca4fcfc37bf3e34094d4602f1328f6397a6387"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.19/Swage-0.4.19-windows.zip",
-  "size": 90266137,
-  "sha256": "be56399f0d706c847f2a6d5fe0d63cda0a5d299452b08dce3331385c8b6f4210"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.20/Swage-0.4.20-windows.zip",
+  "size": 90321041,
+  "sha256": "7a9ef410733d4ee8d08fde71ad3cb815c413e6fa432d751cc014a8c24a578908"
  }
 }
