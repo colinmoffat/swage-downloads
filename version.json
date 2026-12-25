@@ -1,0 +1,20 @@
+{
+ "version": "0.4.22",
+ "day": "2026-12-25",
+ "news": [
+  "New setting under Settings, Look: Experimental versions. Newer builds are offered only if you turn it on, and they cannot play online",
+  "Fewer slips by touch: a tap on a banner or a wall no longer drops your army",
+  "All games has shelves to choose from, and each game says what it is like",
+  "Phones draw ground and models more lightly, and games open faster"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.22/Swage-0.4.22-android.apk",
+  "size": 78932437,
+  "sha256": "d41341905688ceb015980dfff07b5dddbcb806c1eb5df9781054dedf6eac47d1"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.22/Swage-0.4.22-windows.zip",
+  "size": 90396026,
+  "sha256": "031e00a4c2619289c18cae40cbcb48fe57e2b5fb9fdeed3db08e66d9d9182104"
+ }
+}
