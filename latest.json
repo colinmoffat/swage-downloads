@@ -1,20 +1,20 @@
 {
- "version": "0.4.9",
+ "version": "0.4.10",
  "news": [
-  "Rows go round corners and carry on from the last one, with Undo",
-  "Spells are easier on a phone: a large mark, a named button, then tap the target",
-  "New home screen: pick a game by its picture, with every other game below",
-  "New game: Ring for Trouble, and games now have sounds and music of their own",
-  "Match panels have a new look, and the minimap follows the land as it changes"
+  "Black Sheep reworked: one clear goal, rings that show who stood near, a dog that answers, and new tricks for wolves",
+  "Every match says what to do and how you win, and why something did not work",
+  "A wolf you control now always goes where you tell it",
+  "New game: What the Tide Brought",
+  "Better ground, lava, eggs and stones, and lighter work for phones"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.9/Swage-0.4.9-android.apk",
-  "size": 82886262,
-  "sha256": "112df038546f3656502d52f57c6aa9372ef65b7f6fa41c9d696eafc83963254c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.10/Swage-0.4.10-android.apk",
+  "size": 83390754,
+  "sha256": "30abf7f2370164f6bffb83ff8d968a2c6c4cb833d41d2c2403a36b2b3f9368ce"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.9/Swage-0.4.9-windows.zip",
-  "size": 94943654,
-  "sha256": "967633ba6c9a4388ff5e4db0349f0471512f85ae65b2948a40a8437e7114b7d8"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.10/Swage-0.4.10-windows.zip",
+  "size": 93895982,
+  "sha256": "c47c9af66b771ab964a7e161cf9e1d270e86dda114d53760e400f8cd9774296c"
  }
 }
