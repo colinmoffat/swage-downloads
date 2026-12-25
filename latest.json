@@ -1,19 +1,19 @@
 {
- "version": "0.4.6",
+ "version": "0.4.7",
  "news": [
-  "Footman Frenzy: no more first person by accident",
-  "Placing towers on a phone: move the view, then press one big button",
-  "Clearer game pages that fit the phone, bigger letters and buttons",
-  "New: Hush, Before the Bell, Friends in High Places, a second Kiln and Kite map"
+  "Game cards say more plainly who you are and what the points are",
+  "Menus fit on small phones and at the largest text size",
+  "Units and heroes now have their own pictures in the panel, on buttons and in score lists",
+  "Shadows on phones take less work to draw"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-android.apk",
-  "size": 81168783,
-  "sha256": "cdf1654022a72dff591a21878bed7c1e8c65cdd4b35bc574e614a244ebc98d5d"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-android.apk",
+  "size": 81685561,
+  "sha256": "5b1132826fe1f8dc697031a2eebe744e73569379f0a5e42ba30e8280e20a7f4b"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-windows.zip",
-  "size": 93157272,
-  "sha256": "26f9da5917c8348dbe3a2a1fc2b89b83aaa363ca879df70aa90cc5c8f3a128c1"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-windows.zip",
+  "size": 93729376,
+  "sha256": "810fb2fa00d6ae6f6c93a7a78dba4f09d4613f8f1e33819395874f6059a18516"
  }
 }

@@ -1,19 +1,19 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.6
+# Swage 0.4.7
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-android.apk)
-81 MB
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-android.apk)
+82 MB
 
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.6/Swage-0.4.6-windows.zip)
-93 MB
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-windows.zip)
+94 MB
 
 ### New in this version
-- Footman Frenzy: no more first person by accident
-- Placing towers on a phone: move the view, then press one big button
-- Clearer game pages that fit the phone, bigger letters and buttons
-- New: Hush, Before the Bell, Friends in High Places, a second Kiln and Kite map
+- Game cards say more plainly who you are and what the points are
+- Menus fit on small phones and at the largest text size
+- Units and heroes now have their own pictures in the panel, on buttons and in score lists
+- Shadows on phones take less work to draw
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.
