@@ -1,19 +1,19 @@
 {
- "version": "0.4.13",
+ "version": "0.4.14",
  "news": [
-  "On computers: Make a game now starts from seven small games that already play",
-  "No Vacancy, Ring for Trouble and Wet Paint have sounds of their own",
-  "Building a row now marks any spot it had to leave out",
-  "With friends on a poor connection, panels now fill in as they should"
+  "On computers: the editor can now make rules without code, with conditions, points and rounds",
+  "Change what a unit is in the editor, and place any model as scenery",
+  "The editor says what a game is missing, takes you there, and lets the computer play it",
+  "Give your game to a friend on the same Wi-Fi: they get it when they join"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.13/Swage-0.4.13-android.apk",
-  "size": 78854518,
-  "sha256": "9e9c11a1bc424e13391bdac05d40464abbbb491c0b0d6cbd8efacd18c457cdbd"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.14/Swage-0.4.14-android.apk",
+  "size": 79097200,
+  "sha256": "f9c255be222bc2e8c2853cf950bed3aed866a3f90ac278fcf4cef8d324ba3a3c"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.13/Swage-0.4.13-windows.zip",
-  "size": 89532871,
-  "sha256": "3fd694945c723f1caea686f0e4c4f2b8979b8548e390f523aae95191ea778308"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.14/Swage-0.4.14-windows.zip",
+  "size": 89779577,
+  "sha256": "fae8d8ef9847a9dc1d0c3db694c60448006a4f8f1546bfa8e57007799e1494c5"
  }
 }
