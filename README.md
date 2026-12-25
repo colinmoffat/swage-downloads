@@ -1,20 +1,21 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.10
+# Swage 0.4.11
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.10/Swage-0.4.10-android.apk)
-83 MB
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-android.apk)
+77 MB
 
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.10/Swage-0.4.10-windows.zip)
-94 MB
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-windows.zip)
+88 MB
 
 ### New in this version
-- Black Sheep reworked: one clear goal, rings that show who stood near, a dog that answers, and new tricks for wolves
-- Every match says what to do and how you win, and why something did not work
-- A wolf you control now always goes where you tell it
-- New game: What the Tide Brought
-- Better ground, lava, eggs and stones, and lighter work for phones
+- New game: Good Neighbours, settle an island by turns and trade with your friends
+- New game: No Vacancy, fill your hotel yard with guests and send trouble to the other hotel
+- Groundswell has a second place to play: four castles with high ground
+- What the Tide Brought has four isles, and players can vote to pause
+- Before the Bell: a called hand no longer forgets you after picking up salvage
+- A calmer phone screen, and a first look at another new game, The Long Table
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.

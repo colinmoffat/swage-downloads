@@ -1,20 +1,21 @@
 {
- "version": "0.4.10",
+ "version": "0.4.11",
  "news": [
-  "Black Sheep reworked: one clear goal, rings that show who stood near, a dog that answers, and new tricks for wolves",
-  "Every match says what to do and how you win, and why something did not work",
-  "A wolf you control now always goes where you tell it",
-  "New game: What the Tide Brought",
-  "Better ground, lava, eggs and stones, and lighter work for phones"
+  "New game: Good Neighbours, settle an island by turns and trade with your friends",
+  "New game: No Vacancy, fill your hotel yard with guests and send trouble to the other hotel",
+  "Groundswell has a second place to play: four castles with high ground",
+  "What the Tide Brought has four isles, and players can vote to pause",
+  "Before the Bell: a called hand no longer forgets you after picking up salvage",
+  "A calmer phone screen, and a first look at another new game, The Long Table"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.10/Swage-0.4.10-android.apk",
-  "size": 83390754,
-  "sha256": "30abf7f2370164f6bffb83ff8d968a2c6c4cb833d41d2c2403a36b2b3f9368ce"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-android.apk",
+  "size": 76965242,
+  "sha256": "8dfe1ec5a2b718418d6bddf3f4f0be84b97d593160528bb4c3208c9c7e6c52bc"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.10/Swage-0.4.10-windows.zip",
-  "size": 93895982,
-  "sha256": "c47c9af66b771ab964a7e161cf9e1d270e86dda114d53760e400f8cd9774296c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-windows.zip",
+  "size": 87531588,
+  "sha256": "649b49fb63c8189c33330a0f4499d822ca267051cf29a488624f53a39df307a3"
  }
 }
