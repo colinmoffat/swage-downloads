@@ -6,6 +6,9 @@
 ## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.3/Swage-0.4.3-android.apk)
 79 MB
 
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.3/Swage-0.4.3-windows.zip)
+91 MB
+
 ### New in this version
 - One finger selects, two fingers move, zoom and turn the view
 - The Select button is now Add: what you pick joins what you had
