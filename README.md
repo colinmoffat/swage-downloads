@@ -1,21 +1,21 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.11
+# Swage 0.4.12
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-android.apk)
-77 MB
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.12/Swage-0.4.12-android.apk)
+78 MB
 
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-windows.zip)
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.12/Swage-0.4.12-windows.zip)
 88 MB
 
 ### New in this version
-- New game: Good Neighbours, settle an island by turns and trade with your friends
-- New game: No Vacancy, fill your hotel yard with guests and send trouble to the other hotel
-- Groundswell has a second place to play: four castles with high ground
-- What the Tide Brought has four isles, and players can vote to pause
-- Before the Bell: a called hand no longer forgets you after picking up salvage
-- A calmer phone screen, and a first look at another new game, The Long Table
+- Phones: one bar at the top, more room to play, and a tap on the small map offers to send your hero there
+- The Long Table now has contracts, votes, battles, discoveries and three ways to win
+- Matches by turns at home are kept and can go on another evening
+- No Vacancy: the four guilds are closer in strength
+- What the Tide Brought: better computer players, and playing together now has an end
+- Kiln and Kite: a paper soldier no longer breaks like a pot
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.

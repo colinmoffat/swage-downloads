@@ -1,21 +1,21 @@
 {
- "version": "0.4.11",
+ "version": "0.4.12",
  "news": [
-  "New game: Good Neighbours, settle an island by turns and trade with your friends",
-  "New game: No Vacancy, fill your hotel yard with guests and send trouble to the other hotel",
-  "Groundswell has a second place to play: four castles with high ground",
-  "What the Tide Brought has four isles, and players can vote to pause",
-  "Before the Bell: a called hand no longer forgets you after picking up salvage",
-  "A calmer phone screen, and a first look at another new game, The Long Table"
+  "Phones: one bar at the top, more room to play, and a tap on the small map offers to send your hero there",
+  "The Long Table now has contracts, votes, battles, discoveries and three ways to win",
+  "Matches by turns at home are kept and can go on another evening",
+  "No Vacancy: the four guilds are closer in strength",
+  "What the Tide Brought: better computer players, and playing together now has an end",
+  "Kiln and Kite: a paper soldier no longer breaks like a pot"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-android.apk",
-  "size": 76965242,
-  "sha256": "8dfe1ec5a2b718418d6bddf3f4f0be84b97d593160528bb4c3208c9c7e6c52bc"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.12/Swage-0.4.12-android.apk",
+  "size": 77776419,
+  "sha256": "a9d396c610f19dddc7c747b67612dd14b8ddcf48d467f3603b79d5e05e0cb9aa"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.11/Swage-0.4.11-windows.zip",
-  "size": 87531588,
-  "sha256": "649b49fb63c8189c33330a0f4499d822ca267051cf29a488624f53a39df307a3"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.12/Swage-0.4.12-windows.zip",
+  "size": 88377136,
+  "sha256": "350faae787d8ebefe95caaa0af4dbe067d8576caa714083c21185ea04656d10c"
  }
 }
