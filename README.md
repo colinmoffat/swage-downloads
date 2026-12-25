@@ -6,6 +6,9 @@
 ## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.19/Swage-0.4.19-android.apk)
 79 MB
 
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.19/Swage-0.4.19-windows.zip)
+90 MB
+
 ### New in this version
 - Fixed: on a phone Swage could sit at Unpacking the games for minutes and never get past it
 - Otherwise the same as 0.4.18
