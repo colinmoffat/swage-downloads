@@ -1,19 +1,20 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.7
+# Swage 0.4.8
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-android.apk)
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.8/Swage-0.4.8-android.apk)
 82 MB
 
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-windows.zip)
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.8/Swage-0.4.8-windows.zip)
 94 MB
 
 ### New in this version
-- Game cards say more plainly who you are and what the points are
-- Menus fit on small phones and at the largest text size
-- Units and heroes now have their own pictures in the panel, on buttons and in score lists
-- Shadows on phones take less work to draw
+- Black Sheep has a new look, and wolves are now played from above
+- New game: Wet Paint, a tower defense where colours mix
+- Map editor: set the size, make both sides fair, mark areas and add rules without code
+- Tips say in plain numbers what the thing in your hand does and what one more adds
+- Fights are fairer: your side of the map no longer gives an edge
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.

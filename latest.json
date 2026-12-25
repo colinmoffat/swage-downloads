@@ -1,19 +1,20 @@
 {
- "version": "0.4.7",
+ "version": "0.4.8",
  "news": [
-  "Game cards say more plainly who you are and what the points are",
-  "Menus fit on small phones and at the largest text size",
-  "Units and heroes now have their own pictures in the panel, on buttons and in score lists",
-  "Shadows on phones take less work to draw"
+  "Black Sheep has a new look, and wolves are now played from above",
+  "New game: Wet Paint, a tower defense where colours mix",
+  "Map editor: set the size, make both sides fair, mark areas and add rules without code",
+  "Tips say in plain numbers what the thing in your hand does and what one more adds",
+  "Fights are fairer: your side of the map no longer gives an edge"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-android.apk",
-  "size": 81685561,
-  "sha256": "5b1132826fe1f8dc697031a2eebe744e73569379f0a5e42ba30e8280e20a7f4b"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.8/Swage-0.4.8-android.apk",
+  "size": 82019528,
+  "sha256": "c9651e3d786d860ab9a0785da5db941e72af989ebbc6b855494bb9fb167bfa6c"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.7/Swage-0.4.7-windows.zip",
-  "size": 93729376,
-  "sha256": "810fb2fa00d6ae6f6c93a7a78dba4f09d4613f8f1e33819395874f6059a18516"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.8/Swage-0.4.8-windows.zip",
+  "size": 94103703,
+  "sha256": "bb564d5bf8417463c92a945ac1b6af45b5e95159d79d8c4e83994fcd188b2cc2"
  }
 }
