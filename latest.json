@@ -1,0 +1,14 @@
+{
+ "version": "0.4.3",
+ "news": [
+  "One finger selects, two fingers move, zoom and turn the view",
+  "The Select button is now Add: what you pick joins what you had",
+  "Swage tells you here when there is a new version",
+  "The app is 13 MB smaller"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.3/Swage-0.4.3-android.apk",
+  "size": 78754174,
+  "sha256": "53b244db78a19ce0b68992813cf105bb93e8eec2d03250e02e0c6ba64ba4b9cd"
+ }
+}
