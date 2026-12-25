@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="256" height="256">
+<!-- Swage: a smith's hammer striking hot metal. Drawn by hand, no outside art. Plain shapes and gradients only,
+     so Godot's SVG reader draws it the same as a browser. Must stay readable at 32 px. -->
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe49a"/><stop offset=".45" stop-color="#e2a93b"/><stop offset="1" stop-color="#8a5318"/></linearGradient>
+<linearGradient id="goldin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4714"/><stop offset="1" stop-color="#f3c562"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b4f8f"/><stop offset=".55" stop-color="#1b2c5c"/><stop offset="1" stop-color="#141a38"/></linearGradient>
+<radialGradient id="ember" cx="770" cy="720" r="600" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb53a"/><stop offset=".28" stop-color="#f0641e" stop-opacity=".85"/><stop offset=".65" stop-color="#a32a2a" stop-opacity=".35"/><stop offset="1" stop-color="#a32a2a" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c3cddd"/><stop offset=".6" stop-color="#a3afc1"/><stop offset=".85" stop-color="#d9a76a"/><stop offset="1" stop-color="#ffc45a"/></linearGradient>
+<linearGradient id="under" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#444f66"/><stop offset=".62" stop-color="#5d6981"/><stop offset="1" stop-color="#f07a26"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c98a4e"/><stop offset=".45" stop-color="#8a5330"/><stop offset="1" stop-color="#4c2a1a"/></linearGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cf"/><stop offset=".5" stop-color="#ffd04a"/><stop offset="1" stop-color="#ff8a1f"/></linearGradient>
+</defs>
+<rect x="8" y="8" width="1008" height="1008" rx="218" fill="#23140a"/>
+<rect x="20" y="20" width="984" height="984" rx="208" fill="url(#gold)"/>
+<rect x="66" y="66" width="892" height="892" rx="166" fill="url(#goldin)"/>
+<rect x="82" y="82" width="860" height="860" rx="152" fill="url(#sky)"/>
+<rect x="82" y="82" width="860" height="860" rx="152" fill="url(#ember)"/>
+<!-- the burst where it lands -->
+<path fill="url(#hot)" d="M928 773 L866 773 L889 844 L820 816 L814 928 L758 827 L704 873 L699 803 L601 832 L663 751 L620 721 L661 688 L563 593 L693 634 L689 555 L750 605 L793 502 L812 612 L873 587 L862 652 L928 638 L881 712 Z"/>
+<!-- the hammer, drawn upright around 0,0 and tilted -->
+<g transform="translate(462 430) rotate(38) scale(.92)">
+<path fill="#0b1026" fill-opacity=".55" d="M-316 -262 H316 L346 -232 V28 L316 58 H92 V452 H-60 V58 H-316 L-346 28 V-232 Z" transform="translate(26 22)"/>
+<rect x="-56" y="-20" width="112" height="456" rx="34" fill="#23140a"/>
+<rect x="-42" y="-20" width="84" height="442" rx="24" fill="url(#wood)"/>
+<path fill="#e2a93b" d="M-42 186 L42 146 V186 L-42 226 Z M-42 266 L42 226 V266 L-42 306 Z"/>
+<rect x="-66" y="372" width="132" height="86" rx="30" fill="#23140a"/>
+<rect x="-52" y="386" width="104" height="58" rx="18" fill="url(#gold)"/>
+<path fill="#171c33" d="M-322 -290 H322 L352 -258 V42 L322 74 H-322 L-352 42 V-258 Z"/>
+<path fill="#eef4ff" d="M-300 -268 H300 L262 -196 H-262 Z"/>
+<path fill="url(#under)" d="M-300 52 H300 L262 -30 H-262 Z"/>
+<path fill="#dfe8f6" d="M-300 -268 L-262 -196 V-30 L-300 52 L-330 32 V-248 Z"/>
+<path fill="#ffe08a" d="M300 -268 L262 -196 V-30 L300 52 L330 32 V-248 Z"/>
+<rect x="-262" y="-196" width="524" height="166" fill="url(#face)"/>
+<path fill="#23140a" d="M-108 -282 H108 V66 H-108 Z"/>
+<rect x="-94" y="-274" width="188" height="332" fill="url(#gold)"/>
+<path fill="#ffefb8" d="M-94 -274 H94 L78 -204 H-78 Z"/>
+<path fill="#23140a" d="M0 -190 L70 -113 L0 -36 L-70 -113 Z"/>
+<path fill="#3fd0e8" d="M0 -170 L52 -113 L0 -56 L-52 -113 Z"/>
+<path fill="#c9f8ff" d="M0 -170 L52 -113 H0 L-52 -113 Z"/>
+</g>
+<!-- sparks -->
+<path fill="#ffe08a" d="M560 846 l22 32 -22 32 -22 -32 Z M872 470 l22 32 -22 32 -22 -32 Z M440 800 l15 20 -15 20 -15 -20 Z M800 380 l13 18 -13 18 -13 -18 Z"/>
+</svg>
