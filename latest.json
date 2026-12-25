@@ -1,20 +1,20 @@
 {
- "version": "0.4.8",
+ "version": "0.4.9",
  "news": [
-  "Black Sheep has a new look, and wolves are now played from above",
-  "New game: Wet Paint, a tower defense where colours mix",
-  "Map editor: set the size, make both sides fair, mark areas and add rules without code",
-  "Tips say in plain numbers what the thing in your hand does and what one more adds",
-  "Fights are fairer: your side of the map no longer gives an edge"
+  "Rows go round corners and carry on from the last one, with Undo",
+  "Spells are easier on a phone: a large mark, a named button, then tap the target",
+  "New home screen: pick a game by its picture, with every other game below",
+  "New game: Ring for Trouble, and games now have sounds and music of their own",
+  "Match panels have a new look, and the minimap follows the land as it changes"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.8/Swage-0.4.8-android.apk",
-  "size": 82019528,
-  "sha256": "c9651e3d786d860ab9a0785da5db941e72af989ebbc6b855494bb9fb167bfa6c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.9/Swage-0.4.9-android.apk",
+  "size": 82886262,
+  "sha256": "112df038546f3656502d52f57c6aa9372ef65b7f6fa41c9d696eafc83963254c"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.8/Swage-0.4.8-windows.zip",
-  "size": 94103703,
-  "sha256": "bb564d5bf8417463c92a945ac1b6af45b5e95159d79d8c4e83994fcd188b2cc2"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.9/Swage-0.4.9-windows.zip",
+  "size": 94943654,
+  "sha256": "967633ba6c9a4388ff5e4db0349f0471512f85ae65b2948a40a8437e7114b7d8"
  }
 }
