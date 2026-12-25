@@ -1,20 +1,12 @@
 {
- "version": "0.4.18",
+ "version": "0.4.19",
  "news": [
-  "For the freeze on the loading screen: a phone now opens the menus without drawing the world first",
-  "If a start does not come through, Swage says where it stopped and can still fetch an update",
-  "Get back into a match after closing the program or putting the phone away",
-  "Join late with the same code, or watch where a game has no secrets",
-  "Fixed a steady stutter when a device's clock ran slightly off"
+  "Fixed: on a phone Swage could sit at Unpacking the games for minutes and never get past it",
+  "Otherwise the same as 0.4.18"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.18/Swage-0.4.18-android.apk",
-  "size": 79627771,
-  "sha256": "a814e2ca737aefc13d39241716ba65ca896bdad0ab80c388ae8c044194f8baed"
- },
- "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.18/Swage-0.4.18-windows.zip",
-  "size": 90257910,
-  "sha256": "2acd0901c82ad414ddbe68cf1618e93005f20b9e8263f61f451150688d23d13c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.19/Swage-0.4.19-android.apk",
+  "size": 78780058,
+  "sha256": "2d22cd230423181ecf85a35feef6d6934ec40d8308baaa716d69f775a79e0590"
  }
 }

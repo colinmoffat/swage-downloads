@@ -1,20 +1,14 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.18
+# Swage 0.4.19
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.18/Swage-0.4.18-android.apk)
-80 MB
-
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.18/Swage-0.4.18-windows.zip)
-90 MB
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.19/Swage-0.4.19-android.apk)
+79 MB
 
 ### New in this version
-- For the freeze on the loading screen: a phone now opens the menus without drawing the world first
-- If a start does not come through, Swage says where it stopped and can still fetch an update
-- Get back into a match after closing the program or putting the phone away
-- Join late with the same code, or watch where a game has no secrets
-- Fixed a steady stutter when a device's clock ran slightly off
+- Fixed: on a phone Swage could sit at Unpacking the games for minutes and never get past it
+- Otherwise the same as 0.4.18
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.
