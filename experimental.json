@@ -1,20 +1,19 @@
 {
- "version": "0.4.22",
+ "version": "0.4.23",
  "day": "2026-12-25",
  "news": [
-  "New setting under Settings, Look: Experimental versions. Newer builds are offered only if you turn it on, and they cannot play online",
-  "Fewer slips by touch: a tap on a banner or a wall no longer drops your army",
-  "All games has shelves to choose from, and each game says what it is like",
-  "Phones draw ground and models more lightly, and games open faster"
+  "After a match a few sentences tell how it went, and the moment that decided it plays again",
+  "Giants walk through small folk, so idle soldiers no longer plug a gate",
+  "A match by turns or a story now comes out right when two people go first at once"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.22/Swage-0.4.22-android.apk",
-  "size": 78932437,
-  "sha256": "d41341905688ceb015980dfff07b5dddbcb806c1eb5df9781054dedf6eac47d1"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.23/Swage-0.4.23-android.apk",
+  "size": 79228220,
+  "sha256": "10b96d0f646baf12dd0c52ea5bb1cc54ab9bb2319b773bf2283db063b0f3b277"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.22/Swage-0.4.22-windows.zip",
-  "size": 90396026,
-  "sha256": "031e00a4c2619289c18cae40cbcb48fe57e2b5fb9fdeed3db08e66d9d9182104"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.23/Swage-0.4.23-windows.zip",
+  "size": 90736937,
+  "sha256": "1714ce9dcbf32bedc0455d4814698e2634b8943de5cfb9a789ab25763dd08a05"
  }
 }

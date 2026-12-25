@@ -2,11 +2,34 @@
 
 # Swage 0.4.20
 
+<img src="pictures/groundswell.jpg" alt="Groundswell">
+
+**Groundswell.** Four homes, endless soldiers: lead yours and destroy the other three.
+
 ## [Get Swage 0.4.20 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.20/Swage-0.4.20-android.apk)
 79 MB
 
 ## [Get Swage 0.4.20 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.20/Swage-0.4.20-windows.zip)
 90 MB
+
+### Some of the games
+<table>
+<tr>
+<td width="50%" valign="top"><img src="pictures/kiln_and_kite.jpg" alt="Kiln and Kite"><br><b>Kiln and Kite</b><br>Three against three: pick a hero and destroy the enemy town.</td>
+<td width="50%" valign="top"><img src="pictures/black_sheep.jpg" alt="Black Sheep"><br><b>Black Sheep</b><br>Wolves hide among 90 sheep. One shepherd has to find them in time.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="pictures/what_the_tide_brought.jpg" alt="What the Tide Brought"><br><b>What the Tide Brought</b><br>Build an island town and watch every cart that feeds it.</td>
+<td width="50%" valign="top"><img src="pictures/thin_crust.jpg" alt="Thin Crust"><br><b>Thin Crust</b><br>Push the others into the lava. Be the last one standing.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="pictures/good_neighbours.jpg" alt="Goat on Seven"><br><b>Goat on Seven</b><br>Settle an island, trade with your neighbours, reach seven points first.</td>
+<td width="50%" valign="top"><img src="pictures/wet_paint.jpg" alt="Wet Paint"><br><b>Wet Paint</b><br>Stop twenty waves of runaway paint before they reach the sleeping cat.</td>
+</tr>
+</table>
+
+### On a phone
+<img src="pictures/phone.jpg" alt="Groundswell on a phone">
 
 ### New in this version
 - Fixed: in an online match one player could press buttons for another
@@ -23,23 +46,22 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.4.22
+### Experimental: Swage 0.4.23
 25 December 2026
 
 **Newer and less tested, so things may be broken. Online play does not work with it**, because the server runs the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.4.22 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.22/Swage-0.4.22-android.apk)
+#### [Get Swage 0.4.23 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.23/Swage-0.4.23-android.apk)
 79 MB
 
-#### [Get Swage 0.4.22 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.22/Swage-0.4.22-windows.zip)
-90 MB
+#### [Get Swage 0.4.23 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.23/Swage-0.4.23-windows.zip)
+91 MB
 
 New in it:
-- New setting under Settings, Look: Experimental versions. Newer builds are offered only if you turn it on, and they cannot play online
-- Fewer slips by touch: a tap on a banner or a wall no longer drops your army
-- All games has shelves to choose from, and each game says what it is like
-- Phones draw ground and models more lightly, and games open faster
+- After a match a few sentences tell how it went, and the moment that decided it plays again
+- Giants walk through small folk, so idle soldiers no longer plug a gate
+- A match by turns or a story now comes out right when two people go first at once
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
