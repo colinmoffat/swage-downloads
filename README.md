@@ -1,19 +1,19 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.14
+# Swage 0.4.15
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.14/Swage-0.4.14-android.apk)
-79 MB
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.15/Swage-0.4.15-android.apk)
+80 MB
 
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.14/Swage-0.4.14-windows.zip)
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.15/Swage-0.4.15-windows.zip)
 90 MB
 
 ### New in this version
-- On computers: the editor can now make rules without code, with conditions, points and rounds
-- Change what a unit is in the editor, and place any model as scenery
-- The editor says what a game is missing, takes you there, and lets the computer play it
-- Give your game to a friend on the same Wi-Fi: they get it when they join
+- Going on with a match by turns no longer closes the game
+- New game: Even Keel, where every fighter has a weight and your raft sinks under them
+- Make a game: Escape now keeps unsaved work, and more about a unit can be changed
+- No Vacancy: the four guilds are now evenly matched
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.

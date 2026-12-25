@@ -1,19 +1,19 @@
 {
- "version": "0.4.14",
+ "version": "0.4.15",
  "news": [
-  "On computers: the editor can now make rules without code, with conditions, points and rounds",
-  "Change what a unit is in the editor, and place any model as scenery",
-  "The editor says what a game is missing, takes you there, and lets the computer play it",
-  "Give your game to a friend on the same Wi-Fi: they get it when they join"
+  "Going on with a match by turns no longer closes the game",
+  "New game: Even Keel, where every fighter has a weight and your raft sinks under them",
+  "Make a game: Escape now keeps unsaved work, and more about a unit can be changed",
+  "No Vacancy: the four guilds are now evenly matched"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.14/Swage-0.4.14-android.apk",
-  "size": 79097200,
-  "sha256": "f9c255be222bc2e8c2853cf950bed3aed866a3f90ac278fcf4cef8d324ba3a3c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.15/Swage-0.4.15-android.apk",
+  "size": 79527799,
+  "sha256": "fc6edac125da6f5dd35aabcd0751ec7bcd8db4144f37e2b66e52e78d22358c2f"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.14/Swage-0.4.14-windows.zip",
-  "size": 89779577,
-  "sha256": "fae8d8ef9847a9dc1d0c3db694c60448006a4f8f1546bfa8e57007799e1494c5"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.15/Swage-0.4.15-windows.zip",
+  "size": 90164015,
+  "sha256": "a644c0aa056c27670a72338c18839c5e00e30ed57f4b2f1e0056b386a3f96ede"
  }
 }
