@@ -6,6 +6,9 @@
 ## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.4/Swage-0.4.4-android.apk)
 80 MB
 
+## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.4/Swage-0.4.4-windows.zip)
+92 MB
+
 ### New in this version
 - A loading screen with a bar instead of a black screen at the start
 - New game: Thin Crust
