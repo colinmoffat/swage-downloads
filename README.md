@@ -1,19 +1,16 @@
 <img src="icon.svg" width="96" alt="">
 
-# Swage 0.4.3
+# Swage 0.4.4
 25 December 2026
 
-## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.3/Swage-0.4.3-android.apk)
-79 MB
-
-## [Get Swage for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.3/Swage-0.4.3-windows.zip)
-91 MB
+## [Get Swage for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.4/Swage-0.4.4-android.apk)
+80 MB
 
 ### New in this version
-- One finger selects, two fingers move, zoom and turn the view
-- The Select button is now Add: what you pick joins what you had
-- Swage tells you here when there is a new version
-- The app is 13 MB smaller
+- A loading screen with a bar instead of a black screen at the start
+- New game: Thin Crust
+- Names over heroes no longer cover the buttons
+- Fixed: a crash that could happen when closing Swage
 
 ### Putting it on an Android phone
 1. Tap the Android link and wait until the download is done.

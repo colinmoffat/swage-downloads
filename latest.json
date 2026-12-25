@@ -1,19 +1,14 @@
 {
- "version": "0.4.3",
+ "version": "0.4.4",
  "news": [
-  "One finger selects, two fingers move, zoom and turn the view",
-  "The Select button is now Add: what you pick joins what you had",
-  "Swage tells you here when there is a new version",
-  "The app is 13 MB smaller"
+  "A loading screen with a bar instead of a black screen at the start",
+  "New game: Thin Crust",
+  "Names over heroes no longer cover the buttons",
+  "Fixed: a crash that could happen when closing Swage"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.3/Swage-0.4.3-android.apk",
-  "size": 78754174,
-  "sha256": "53b244db78a19ce0b68992813cf105bb93e8eec2d03250e02e0c6ba64ba4b9cd"
- },
- "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.3/Swage-0.4.3-windows.zip",
-  "size": 90700485,
-  "sha256": "eee76b593c81d4ad99c98ee80c3be4430f6716d4b054b6f71b88ab75e245c7f8"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.4/Swage-0.4.4-android.apk",
+  "size": 79693793,
+  "sha256": "6c7c19fe504d7fb59e90d9685fdf19c96ecfe9a031dec37db28e1ad25219611b"
  }
 }
