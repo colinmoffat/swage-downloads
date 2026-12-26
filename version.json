@@ -1,0 +1,19 @@
+{
+ "version": "0.4.27",
+ "day": "2026-12-26",
+ "news": [
+  "New game: Thin Ice, carry the last fire over a frozen sea, for one to four. In 0.4.26 it usually could not be finished; repaired",
+  "Black Sheep: a new trick for each side, and computer players that bluff and can be fooled",
+  "The controls page shows how to fight with the thumbstick"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.27/Swage-0.4.27-android.apk",
+  "size": 79907319,
+  "sha256": "c1dc685a8dd8552378efba410ae13cd8aee6f86cb075c78c95665bd3a43343f2"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.27/Swage-0.4.27-windows.zip",
+  "size": 91516537,
+  "sha256": "1861f753d95d14f7750dd639412cc68233395e45ae975d93cee04984fc9a117a"
+ }
+}
