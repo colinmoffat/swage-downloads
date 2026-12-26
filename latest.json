@@ -1,19 +1,27 @@
 {
- "version": "0.4.20",
+ "version": "0.5.1",
+ "day": "2026-12-26",
  "news": [
-  "Fixed: in an online match one player could press buttons for another",
-  "A crowd at the door, very quick taps or a broken game no longer spoil a match for the others",
-  "A phone shows its menus after at most 20 seconds of unpacking, and models are built a third faster",
-  "Even Keel online uses about a sixth of the data"
+  "With friends: one code gets everybody into the same match, and one tap starts the next one",
+  "Phones: menus are see-through and much smaller in every game, with a thumbstick to walk heroes",
+  "Even Keel: the shop is one row of pictures, and your bench is free to tap",
+  "Groundswell takes up to six, on larger maps, and a new land each time",
+  "New games: Thin Ice and Spillway",
+  "New to this? Most games now guide you, and a practice meadow teaches the controls"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.20/Swage-0.4.20-android.apk",
-  "size": 78837402,
-  "sha256": "2d6a05c2ad544acd6e343deb1dca4fcfc37bf3e34094d4602f1328f6397a6387"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.1/Swage-0.5.1-android.apk",
+  "size": 80578602,
+  "sha256": "ee37198b3cdaf48971b9c2c575fa551c6c63b790f0d147ff96a03e5df491001a"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.20/Swage-0.4.20-windows.zip",
-  "size": 90321041,
-  "sha256": "7a9ef410733d4ee8d08fde71ad3cb815c413e6fa432d751cc014a8c24a578908"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.1/Swage-0.5.1-windows.zip",
+  "size": 92240866,
+  "sha256": "af5611c71325276839be2c388d56f55b0662887bc63b88c9856a6ee34fdd928c"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.1/Swage-0.5.1-linux.tar.xz",
+  "size": 72543612,
+  "sha256": "1d433ee9ce73d7311341b5b385dc1c8955da6ae89b084e8c3d2d391be586dd57"
  }
 }
