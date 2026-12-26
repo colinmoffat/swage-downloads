@@ -46,26 +46,25 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.0
+### Experimental: Swage 0.5.1
 26 December 2026
 
 **Newer and less tested, so things may be broken. Online play does not work with it**, because the server runs the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.0 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-android.apk)
+#### [Get Swage 0.5.1 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.1/Swage-0.5.1-android.apk)
 81 MB
 
-#### [Get Swage 0.5.0 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-windows.zip)
+#### [Get Swage 0.5.1 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.1/Swage-0.5.1-windows.zip)
 92 MB
 
-#### [Get Swage 0.5.0 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-linux.tar.xz)
+#### [Get Swage 0.5.1 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.1/Swage-0.5.1-linux.tar.xz)
 73 MB
 
 New in it:
-- With friends: one code gets everybody into the same match, and one tap starts the next one
-- Phones: smaller bars at the top, text and buttons that fit every screen shape, iPhone too
-- Groundswell takes up to six, on larger maps, and three against two is fair
-- Whoever leaves, drops out or comes late no longer spoils a match for the others
+- Phones: the menus let go of the field in every game, see-through and much smaller
+- Even Keel: the shop is one row of pictures, and your bench is free to tap
+- Kiln and Kite and Friends in High Places now say on a phone how long until you are back, and show your gold in the shop
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
