@@ -1,28 +1,28 @@
 {
- "version": "0.5.3",
+ "version": "0.5.4",
  "day": "2026-12-26",
  "news": [
-  "Play with friends: see who is online, invite them with one press, or join their lobby",
-  "An invitation shows up wherever your friend is, even during a match",
-  "Everybody needs 0.5.3 to play online together",
-  "Plainer words in every game, menu and button, and how to win stays on the screen on a phone",
-  "Even Keel shows which crews are active, and what a fight did",
-  "Every ability shows where it lands and whether it hit, and orders show at once",
-  "New light, water and nights"
+  "Groundswell: a group you send somewhere now fights whoever it meets, marked with red blades. Retreat, or holding your finger on the ground, only walks, marked in green",
+  "Groundswell: \"To me\" brings all your soldiers and every new wave to your hero, until you press \"Gather here\"",
+  "Groundswell: the bar at the top shows your home's life, and the beam over the gate is gone",
+  "Six games show damage and points where they happen",
+  "Phones: the page of games no longer jumps when a game nearby appears",
+  "To play together on one Wi-Fi, everybody needs 0.5.4"
  ],
+ "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.3/Swage-0.5.3-android.apk",
-  "size": 81176881,
-  "sha256": "a1fbb7c0e9e4e69da87e838b9f61122a2a283d7b5c599ce04c54ee4e96426473"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-android.apk",
+  "size": 81701811,
+  "sha256": "071e9c1aaf839f18d443698170508015987748a98f4058557a5794e92090571c"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.3/Swage-0.5.3-windows.zip",
-  "size": 94521724,
-  "sha256": "31c16c37eddc99618b315fa306d1f8a0bfc564a244e64ee82653c65c793fc50b"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-windows.zip",
+  "size": 95027085,
+  "sha256": "ae998247d5f6450b29cb2fa5a7ac343a9b7e53ddb9a25d03e11077542a20335c"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.3/Swage-0.5.3-linux.tar.xz",
-  "size": 73007112,
-  "sha256": "eb4ecc73fdf88e5479b26737743f7e36171313a0556b6167c10b2004b135edf9"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-linux.tar.xz",
+  "size": 73345508,
+  "sha256": "66d2b4e8e88c6bbcd3423258b8453469eedd0f03f84b01ad75a8ce01ecb1b0b6"
  }
 }
