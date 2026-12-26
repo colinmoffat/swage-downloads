@@ -1,0 +1,28 @@
+{
+ "version": "0.5.4",
+ "day": "2026-12-26",
+ "news": [
+  "Groundswell: a group you send somewhere now fights whoever it meets, marked with red blades. Retreat, or holding your finger on the ground, only walks, marked in green",
+  "Groundswell: \"To me\" brings all your soldiers and every new wave to your hero, until you press \"Gather here\"",
+  "Groundswell: the bar at the top shows your home's life, and the beam over the gate is gone",
+  "Kiln and Kite, Friends in High Places, House Rules, No Vacancy, Thin Crust and Spillway show damage and points where they happen",
+  "Phones: the page of games no longer jumps when a game nearby appears",
+  "All 23 example games say what to do, and three of them are repaired"
+ ],
+ "server": "0.5.3",
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-android.apk",
+  "size": 81701811,
+  "sha256": "071e9c1aaf839f18d443698170508015987748a98f4058557a5794e92090571c"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-windows.zip",
+  "size": 95027085,
+  "sha256": "ae998247d5f6450b29cb2fa5a7ac343a9b7e53ddb9a25d03e11077542a20335c"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-linux.tar.xz",
+  "size": 73345508,
+  "sha256": "66d2b4e8e88c6bbcd3423258b8453469eedd0f03f84b01ad75a8ce01ecb1b0b6"
+ }
+}
