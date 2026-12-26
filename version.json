@@ -1,0 +1,26 @@
+{
+ "version": "0.5.2",
+ "day": "2026-12-26",
+ "news": [
+  "Even Keel: your crews stay in sight while you move people around: which are active, what they give you, and who is missing",
+  "Even Keel: after a fight you see the damage, on the raft and on your lives, instead of a line about who won",
+  "Every ability in every game shows the same signs: where it will land, how wide it is, and whether it hit, missed or was stopped",
+  "When a button refuses, it says why more often, and on a phone you can read it above the buttons",
+  "Black Sheep, Wet Paint, The Long Table and No Vacancy: small repairs on phones"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.2/Swage-0.5.2-android.apk",
+  "size": 80675461,
+  "sha256": "480c5254f004d5bb1294acd40ac927009e24ba05e4756f6bd2cc732eb17f0a87"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.2/Swage-0.5.2-windows.zip",
+  "size": 94040315,
+  "sha256": "66cf0a0e704aeed124c13210bbf664f7715eb36f2e680b4c0e17c9096fb28a58"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.2/Swage-0.5.2-linux.tar.xz",
+  "size": 72622672,
+  "sha256": "9e50048c5a49cb05c29ff69ea312a53b26adb9294f88b0f0d63fb57feb0c2a2e"
+ }
+}
