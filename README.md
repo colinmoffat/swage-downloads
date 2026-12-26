@@ -46,22 +46,26 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.4.29
+### Experimental: Swage 0.5.0
 26 December 2026
 
 **Newer and less tested, so things may be broken. Online play does not work with it**, because the server runs the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.4.29 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.29/Swage-0.4.29-android.apk)
-80 MB
+#### [Get Swage 0.5.0 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-android.apk)
+81 MB
 
-#### [Get Swage 0.4.29 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.29/Swage-0.4.29-windows.zip)
+#### [Get Swage 0.5.0 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-windows.zip)
 92 MB
 
+#### [Get Swage 0.5.0 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-linux.tar.xz)
+73 MB
+
 New in it:
-- Kiln and Kite on PC: a much smaller interface, a smaller click mark, and towers no longer crumble by themselves
-- Press A to see how far you can attack, in every game
-- New game: Spillway, for one to four. Turn a flood on the herd that wants your granary
+- With friends: one code gets everybody into the same match, and one tap starts the next one
+- Phones: smaller bars at the top, text and buttons that fit every screen shape, iPhone too
+- Groundswell takes up to six, on larger maps, and three against two is fair
+- Whoever leaves, drops out or comes late no longer spoils a match for the others
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
