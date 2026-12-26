@@ -1,0 +1,19 @@
+{
+ "version": "0.4.26",
+ "day": "2026-12-26",
+ "news": [
+  "New to this? A guide in most games says the goal and what to tap, and a practice meadow teaches the controls",
+  "Armies by finger: a tap sends them, holding half a second sends them fighting, Army takes everybody",
+  "More heroes walk with a thumbstick; hold Attack to strike, also while falling back"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.26/Swage-0.4.26-android.apk",
+  "size": 79895031,
+  "sha256": "d84756522b54de5c7bf450eadd2c0cf1b579a6de7a37b093ea4bf9d8004c01e1"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.26/Swage-0.4.26-windows.zip",
+  "size": 91532528,
+  "sha256": "17d10af4220e5ec0baa2a65c60a0ce708d5a869d6901757d7822a7d7f4c12385"
+ }
+}
