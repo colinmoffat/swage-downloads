@@ -46,22 +46,22 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.4.26
+### Experimental: Swage 0.4.27
 26 December 2026
 
 **Newer and less tested, so things may be broken. Online play does not work with it**, because the server runs the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.4.26 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.26/Swage-0.4.26-android.apk)
+#### [Get Swage 0.4.27 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.27/Swage-0.4.27-android.apk)
 80 MB
 
-#### [Get Swage 0.4.26 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.26/Swage-0.4.26-windows.zip)
+#### [Get Swage 0.4.27 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.27/Swage-0.4.27-windows.zip)
 92 MB
 
 New in it:
-- New to this? A guide in most games says the goal and what to tap, and a practice meadow teaches the controls
-- Armies by finger: a tap sends them, holding half a second sends them fighting, Army takes everybody
-- More heroes walk with a thumbstick; hold Attack to strike, also while falling back
+- New game: Thin Ice, carry the last fire over a frozen sea, for one to four. In 0.4.26 it usually could not be finished; repaired
+- Black Sheep: a new trick for each side, and computer players that bluff and can be fooled
+- The controls page shows how to fight with the thumbstick
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
