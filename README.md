@@ -49,3 +49,30 @@
 3. If Play Protect stops it, tap "More details", then "Install anyway". Swage does not come from the Play Store.
 
 After that Swage tells you on its title screen when there is a new version.
+
+---
+
+### Experimental: Swage 0.5.2
+26 December 2026
+
+**Newer and less tested, so things may be broken. Online play does not work with it**, because the server runs the stable version. On the same Wi-Fi everybody needs the same version.
+
+Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
+
+#### [Get Swage 0.5.2 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.2/Swage-0.5.2-android.apk)
+81 MB
+
+#### [Get Swage 0.5.2 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.2/Swage-0.5.2-windows.zip)
+94 MB
+
+#### [Get Swage 0.5.2 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.2/Swage-0.5.2-linux.tar.xz)
+73 MB
+
+New in it:
+- Even Keel: your crews stay in sight while you move people around: which are active, what they give you, and who is missing
+- Even Keel: after a fight you see the damage, on the raft and on your lives, instead of a line about who won
+- Every ability in every game shows the same signs: where it will land, how wide it is, and whether it hit, missed or was stopped
+- When a button refuses, it says why more often, and on a phone you can read it above the buttons
+- Black Sheep, Wet Paint, The Long Table and No Vacancy: small repairs on phones
+
+Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
