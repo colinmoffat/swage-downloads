@@ -1,0 +1,19 @@
+{
+ "version": "0.4.28",
+ "day": "2026-12-26",
+ "news": [
+  "Black Sheep has a second field, the fen at night, and a twist in every later round",
+  "Thin Crust: the shop proposes one thing and says why, and you see who hit whom and why you fell",
+  "Pushes have weight, and your own throw starts at once"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.28/Swage-0.4.28-android.apk",
+  "size": 80006174,
+  "sha256": "be1d984bc25603c6e2f8538f5169e6277e7609d9981366cd7ded8a07485586ac"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.28/Swage-0.4.28-windows.zip",
+  "size": 91653302,
+  "sha256": "58b8800f68f2f2245928a890768e0b654bfae5b399335c6f479f32bc321c5d6d"
+ }
+}
