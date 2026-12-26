@@ -50,3 +50,31 @@
 3. If Play Protect stops it, tap "More details", then "Install anyway". Swage does not come from the Play Store.
 
 After that Swage tells you on its title screen when there is a new version.
+
+---
+
+### Experimental: Swage 0.5.4
+26 December 2026
+
+**Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
+
+Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
+
+#### [Get Swage 0.5.4 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-android.apk)
+82 MB
+
+#### [Get Swage 0.5.4 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-windows.zip)
+95 MB
+
+#### [Get Swage 0.5.4 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-linux.tar.xz)
+73 MB
+
+New in it:
+- Groundswell: a group you send somewhere now fights whoever it meets, marked with red blades. Retreat, or holding your finger on the ground, only walks, marked in green
+- Groundswell: "To me" brings all your soldiers and every new wave to your hero, until you press "Gather here"
+- Groundswell: the bar at the top shows your home's life, and the beam over the gate is gone
+- Kiln and Kite, Friends in High Places, House Rules, No Vacancy, Thin Crust and Spillway show damage and points where they happen
+- Phones: the page of games no longer jumps when a game nearby appears
+- All 23 example games say what to do, and three of them are repaired
+
+Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
