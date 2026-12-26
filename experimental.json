@@ -1,19 +1,19 @@
 {
- "version": "0.4.25",
+ "version": "0.4.26",
  "day": "2026-12-26",
  "news": [
-  "Thin Crust on a phone: walk with a thumbstick, cast spells with one tap or a pull",
-  "Computer players now work as a team, and you can point them somewhere with Call on a phone or Alt and click",
-  "Spell descriptions say what appears, whom it hits and how far it goes"
+  "New to this? A guide in most games says the goal and what to tap, and a practice meadow teaches the controls",
+  "Armies by finger: a tap sends them, holding half a second sends them fighting, Army takes everybody",
+  "More heroes walk with a thumbstick; hold Attack to strike, also while falling back"
  ],
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.25/Swage-0.4.25-android.apk",
-  "size": 79520251,
-  "sha256": "f047b74bbbe85ae9490ddc63e8b5a75ca77da36a3d8dd62d9439f3c14188ea9e"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.26/Swage-0.4.26-android.apk",
+  "size": 79895031,
+  "sha256": "d84756522b54de5c7bf450eadd2c0cf1b579a6de7a37b093ea4bf9d8004c01e1"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.25/Swage-0.4.25-windows.zip",
-  "size": 91090179,
-  "sha256": "681cfbc2ce66c770b865497599196065f522c68d42d5f26ad55a6cca78587db9"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.4.26/Swage-0.4.26-windows.zip",
+  "size": 91532528,
+  "sha256": "17d10af4220e5ec0baa2a65c60a0ce708d5a869d6901757d7822a7d7f4c12385"
  }
 }
