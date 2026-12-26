@@ -1,0 +1,25 @@
+{
+ "version": "0.5.0",
+ "day": "2026-12-26",
+ "news": [
+  "With friends: one code gets everybody into the same match, and one tap starts the next one",
+  "Phones: smaller bars at the top, text and buttons that fit every screen shape, iPhone too",
+  "Groundswell takes up to six, on larger maps, and three against two is fair",
+  "Whoever leaves, drops out or comes late no longer spoils a match for the others"
+ ],
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-android.apk",
+  "size": 80570241,
+  "sha256": "e39272fb4d167c3746b4c12ad7cec94607ca898f33ca1fa714102541af75c9b2"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-windows.zip",
+  "size": 92211472,
+  "sha256": "91a08e5be69addff4db9313da6386072907694d5e00370b3a472f15334313084"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.0/Swage-0.5.0-linux.tar.xz",
+  "size": 72515720,
+  "sha256": "833d29665087fb6c57f38f3f869bac15e023f97b04f8716fef735f166b1234c5"
+ }
+}
