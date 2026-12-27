@@ -52,28 +52,29 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.7
+### Experimental: Swage 0.5.8
 27 December 2026
 
 **Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.7 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-android.apk)
+#### [Get Swage 0.5.8 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.8/Swage-0.5.8-android.apk)
 82 MB
 
-#### [Get Swage 0.5.7 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-windows.zip)
+#### [Get Swage 0.5.8 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.8/Swage-0.5.8-windows.zip)
 95 MB
 
-#### [Get Swage 0.5.7 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-linux.tar.xz)
+#### [Get Swage 0.5.8 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.8/Swage-0.5.8-linux.tar.xz)
 74 MB
 
 New in it:
-- Friends stay together in the lobby while you look around or change the game, and you see who comes and goes
-- Out of a lobby? One press takes you back to the friends you were with
-- Even Keel shows which crews are active, what one more piece would change and why a fight went as it did
-- Groundswell: when your home falls you see your giant at once, and every home's life stays in sight on phones
-- Black Sheep: after each round a table shows who was what
-- The guide points at the button you need
+- Eight games show in the middle of a match how you stand and what comes next, and end with a table of numbers
+- When you steer one hero, the damage you deal shows over whom you hit
+- Kiln and Kite: after a fall you see who did how much damage, and what each side has left
+- The Long Table: one press sets up a trade for the goods you are missing, and at the end you see who gave votes to whom
+- No Vacancy: by day you see who comes tonight and whether your yard can hold them
+- What the Tide Brought says what holds your town up, and a cart you built over comes out again
+- Thin Ice: how many seconds the fire lasts and what the ice ahead can carry
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.

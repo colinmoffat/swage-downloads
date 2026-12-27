@@ -1,28 +1,29 @@
 {
- "version": "0.5.7",
+ "version": "0.5.8",
  "day": "2026-12-27",
  "news": [
-  "Friends stay together in the lobby while you look around or change the game, and you see who comes and goes",
-  "Out of a lobby? One press takes you back to the friends you were with",
-  "Even Keel shows which crews are active, what one more piece would change and why a fight went as it did",
-  "Groundswell: when your home falls you see your giant at once, and every home's life stays in sight on phones",
-  "Black Sheep: after each round a table shows who was what",
-  "The guide points at the button you need"
+  "Eight games show in the middle of a match how you stand and what comes next, and end with a table of numbers",
+  "When you steer one hero, the damage you deal shows over whom you hit",
+  "Kiln and Kite: after a fall you see who did how much damage, and what each side has left",
+  "The Long Table: one press sets up a trade for the goods you are missing, and at the end you see who gave votes to whom",
+  "No Vacancy: by day you see who comes tonight and whether your yard can hold them",
+  "What the Tide Brought says what holds your town up, and a cart you built over comes out again",
+  "Thin Ice: how many seconds the fire lasts and what the ice ahead can carry"
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-android.apk",
-  "size": 81921380,
-  "sha256": "ed8473aa156c3d62aea9c795614764e4be76a5d0d045fcea93af5d2057d616b2"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.8/Swage-0.5.8-android.apk",
+  "size": 81991714,
+  "sha256": "a99d86ea61cd1773abe3c7f88f275ad987b1391c62a0cdc0fee5c7d1d95faf52"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-windows.zip",
-  "size": 95241775,
-  "sha256": "7dd6116039edba36a77671730a793bdaaee51e9d2e3de4b4bc1e6212f210aafb"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.8/Swage-0.5.8-windows.zip",
+  "size": 95322377,
+  "sha256": "38d7fc96d8f58c083a6672d6f6abeace722b96319675326c0d4afec19c6e9195"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-linux.tar.xz",
-  "size": 73530504,
-  "sha256": "65260c2b1a20a5ecab0c185409767eb19bec070d6bc5f428671a95ccea1f8573"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.8/Swage-0.5.8-linux.tar.xz",
+  "size": 73591220,
+  "sha256": "b5dff9994e2f666d943b60deedafba24dd2b79c468befd9ac68a8151b39307c8"
  }
 }
