@@ -49,3 +49,32 @@
 3. If Play Protect stops it, tap "More details", then "Install anyway". Swage does not come from the Play Store.
 
 After that Swage tells you on its title screen when there is a new version.
+
+---
+
+### Experimental: Swage 0.5.5
+27 December 2026
+
+**Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
+
+Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
+
+#### [Get Swage 0.5.5 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-android.apk)
+82 MB
+
+#### [Get Swage 0.5.5 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-windows.zip)
+95 MB
+
+#### [Get Swage 0.5.5 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-linux.tar.xz)
+73 MB
+
+New in it:
+- Groundswell: buy one of three kinds of specialists for your waves, and fight over Old Clinker, who wakes in the middle
+- Playing together on one Wi-Fi no longer gets stuck
+- Tablets show as much of the field as a PC
+- On a slow machine a new order is no longer overtaken by an older one
+- Weak PCs get a simpler, faster picture, and Swage starts sooner
+- House Rules: the next rule is chosen at the side, so you can keep playing
+- Swage no longer crashes when you close it
+
+Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.

@@ -1,28 +1,29 @@
 {
- "version": "0.5.4",
- "day": "2026-12-26",
+ "version": "0.5.5",
+ "day": "2026-12-27",
  "news": [
-  "Groundswell: a group you send somewhere now fights whoever it meets, marked with red blades. Retreat, or holding your finger on the ground, only walks, marked in green",
-  "Groundswell: \"To me\" brings all your soldiers and every new wave to your hero, until you press \"Gather here\"",
-  "Groundswell: the bar at the top shows your home's life, and the beam over the gate is gone",
-  "Kiln and Kite, Friends in High Places, House Rules, No Vacancy, Thin Crust and Spillway show damage and points where they happen",
-  "Phones: the page of games no longer jumps when a game nearby appears",
-  "All 23 example games say what to do, and three of them are repaired"
+  "Groundswell: buy one of three kinds of specialists for your waves, and fight over Old Clinker, who wakes in the middle",
+  "Playing together on one Wi-Fi no longer gets stuck",
+  "Tablets show as much of the field as a PC",
+  "On a slow machine a new order is no longer overtaken by an older one",
+  "Weak PCs get a simpler, faster picture, and Swage starts sooner",
+  "House Rules: the next rule is chosen at the side, so you can keep playing",
+  "Swage no longer crashes when you close it"
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-android.apk",
-  "size": 81701811,
-  "sha256": "071e9c1aaf839f18d443698170508015987748a98f4058557a5794e92090571c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-android.apk",
+  "size": 81756051,
+  "sha256": "3a6cc96b7d293bae441723b199e309ec0793db29919ef5bae02d4d565c4cd69d"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-windows.zip",
-  "size": 95027085,
-  "sha256": "ae998247d5f6450b29cb2fa5a7ac343a9b7e53ddb9a25d03e11077542a20335c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-windows.zip",
+  "size": 95074399,
+  "sha256": "b0bbfca5f87e246680d95f94fac24d74e622d68b0ff4cc9433b9518a22a64d8a"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.4/Swage-0.5.4-linux.tar.xz",
-  "size": 73345508,
-  "sha256": "66d2b4e8e88c6bbcd3423258b8453469eedd0f03f84b01ad75a8ce01ecb1b0b6"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-linux.tar.xz",
+  "size": 73402072,
+  "sha256": "924d14700ff656454d5395dd177b657940116b47f38a7221fedece5542e1e8e1"
  }
 }
