@@ -1,0 +1,28 @@
+{
+ "version": "0.5.7",
+ "day": "2026-12-27",
+ "news": [
+  "Friends stay together in the lobby while you look around or change the game, and you see who comes and goes",
+  "Out of a lobby? One press takes you back to the friends you were with",
+  "Even Keel shows which crews are active, what one more piece would change and why a fight went as it did",
+  "Groundswell: when your home falls you see your giant at once, and every home's life stays in sight on phones",
+  "Black Sheep: after each round a table shows who was what",
+  "The guide points at the button you need"
+ ],
+ "server": "0.5.3",
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-android.apk",
+  "size": 81921380,
+  "sha256": "ed8473aa156c3d62aea9c795614764e4be76a5d0d045fcea93af5d2057d616b2"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-windows.zip",
+  "size": 95241775,
+  "sha256": "7dd6116039edba36a77671730a793bdaaee51e9d2e3de4b4bc1e6212f210aafb"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.7/Swage-0.5.7-linux.tar.xz",
+  "size": 73530504,
+  "sha256": "65260c2b1a20a5ecab0c185409767eb19bec070d6bc5f428671a95ccea1f8573"
+ }
+}
