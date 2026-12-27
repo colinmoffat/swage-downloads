@@ -1,29 +1,28 @@
 {
- "version": "0.5.5",
+ "version": "0.5.6",
  "day": "2026-12-27",
  "news": [
-  "Groundswell: buy one of three kinds of specialists for your waves, and fight over Old Clinker, who wakes in the middle",
-  "Playing together on one Wi-Fi no longer gets stuck",
-  "Tablets show as much of the field as a PC",
-  "On a slow machine a new order is no longer overtaken by an older one",
-  "Weak PCs get a simpler, faster picture, and Swage starts sooner",
-  "House Rules: the next rule is chosen at the side, so you can keep playing",
-  "Swage no longer crashes when you close it"
+  "Names in a fight no longer cover each other",
+  "Tapping an enemy or pulling back by finger goes wrong much less often",
+  "The results say only what is true, and every game calls you You",
+  "Plainer words, buttons and guides in most games, and a button that cannot be used says why",
+  "Clicks made while playing online are no longer lost",
+  "A throw still goes off when whoever it was aimed at falls first"
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-android.apk",
-  "size": 81756051,
-  "sha256": "3a6cc96b7d293bae441723b199e309ec0793db29919ef5bae02d4d565c4cd69d"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.6/Swage-0.5.6-android.apk",
+  "size": 81863346,
+  "sha256": "e677827d3d2bd4e0698f7cf0dc1b0c916a274f9acc69e34355ba0551c2f353d0"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-windows.zip",
-  "size": 95074399,
-  "sha256": "b0bbfca5f87e246680d95f94fac24d74e622d68b0ff4cc9433b9518a22a64d8a"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.6/Swage-0.5.6-windows.zip",
+  "size": 95173968,
+  "sha256": "9a694b8663d08aad8598358aec5d86e37024fd7ffaa96493dc99f0bb2d80507d"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.5/Swage-0.5.5-linux.tar.xz",
-  "size": 73402072,
-  "sha256": "924d14700ff656454d5395dd177b657940116b47f38a7221fedece5542e1e8e1"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.6/Swage-0.5.6-linux.tar.xz",
+  "size": 73456288,
+  "sha256": "30879d7cdbd15b0a36ddab95c466757de4bc3dcacba7429331e863ee014d7d41"
  }
 }
