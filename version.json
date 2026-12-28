@@ -1,0 +1,25 @@
+{
+ "version": "0.5.16",
+ "day": "2026-12-28",
+ "news": [
+  "Every match after the first starts sooner.",
+  "The hint card's words stay clear of its frame, and the longest hints are shorter.",
+  "Shops with wide rows no longer use up a little more memory with every match."
+ ],
+ "server": "0.5.3",
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-android.apk",
+  "size": 83938828,
+  "sha256": "32277ca08e391682d843e083a033fcc5c20489cb2bee009dda85b2a66f1c2928"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-windows.zip",
+  "size": 97535578,
+  "sha256": "242a1e19ec0f123b7e6c25bb908719631117e8582188989fc2bc488a4218c3bc"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-linux.tar.xz",
+  "size": 75237100,
+  "sha256": "a97a5761a0d3a833220e1018055d09d1fd6a10afa58a54affea677b91572600f"
+ }
+}
