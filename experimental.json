@@ -1,27 +1,27 @@
 {
- "version": "0.5.14",
+ "version": "0.5.15",
  "day": "2026-12-28",
  "news": [
-  "Groundswell: gentle opponents now really leave your home alone for the first two minutes",
-  "When several teammates point at the same place, you can read all of them",
-  "The Long Table: buttons that do nothing during a battle are gone while it lasts",
-  "On a phone the hint card is as low as before, and Orders has a sign of its own",
-  "Music and ambience set their volume only when it changes, which makes a very rare crash rarer"
+  "Points tables show how everybody stands. In Hot Rock and five of the games you can start your own from, every opponent only had a dash",
+  "Coloured words, news and prices can be read on every background",
+  "News no longer lies on top of numbers, or on what your teammates point at",
+  "The first steps in House Rules show you a stone worth fetching",
+  "The small map shows the last change of the land"
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-android.apk",
-  "size": 83926540,
-  "sha256": "b9c11471a08a462245d68911505d9c1990d983a5581aef5c82a313fbe71fa58d"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-android.apk",
+  "size": 83934732,
+  "sha256": "6929b0daf4863390bb20724da758fe5ce431bf0e6a2fc580be41bf0469b5e4ab"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-windows.zip",
-  "size": 97527964,
-  "sha256": "013b65de3590a58831ffb59fe25e3c97bb48a8acac59598eb31f82ee6c042848"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-windows.zip",
+  "size": 97535809,
+  "sha256": "77e2f47df77da1e0cad0020e9630a410faf7cf34210624d44ec0905fe780c3a5"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-linux.tar.xz",
-  "size": 75159616,
-  "sha256": "0690872d45be33c55d3c06cfb2ac3579dd8ef85a19fd9b478a058cffee9b8653"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-linux.tar.xz",
+  "size": 75227916,
+  "sha256": "9bbac4025c478314b96523d70a2c1371d9067ebdcf203026b7558f824b3998de"
  }
 }
