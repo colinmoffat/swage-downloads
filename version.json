@@ -1,0 +1,26 @@
+{
+ "version": "0.5.12",
+ "day": "2026-12-28",
+ "news": [
+  "On a phone, an open side panel is always on top. In The Long Table a tap on Ways to win could end your turn.",
+  "Damage numbers no longer pile up: small hits add up into one number, and numbers keep apart.",
+  "Pass It On: the Send panel is a third as wide, so you see more of your garden.",
+  "The Long Table on a phone: the button for trade is called Trade, as the guide says."
+ ],
+ "server": "0.5.3",
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-android.apk",
+  "size": 82408083,
+  "sha256": "0eff6591703e080d6a57abce12d72e210c0c5b7f1f7a779a4f3dc39bff50f472"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-windows.zip",
+  "size": 95764987,
+  "sha256": "5aaad76db1eb7e71e76de2bf9f04f35031893698203efc45eca5b09ba4c46041"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-linux.tar.xz",
+  "size": 73979352,
+  "sha256": "00fdb121668782cbb1bf1a52ad62d9969496b23be68f3303c5036590486a97c5"
+ }
+}
