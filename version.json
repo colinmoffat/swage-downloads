@@ -1,0 +1,27 @@
+{
+ "version": "0.5.11",
+ "day": "2026-12-28",
+ "news": [
+  "Repaired: leaving a match while it is still loading could close Swage. So could a few rare moments in the editor and in photo mode.",
+  "Friends in High Places on a phone: the three wishes to your patron are one tap away.",
+  "House Rules on a PC: the rules in play no longer cover your yard. The Long Table on a phone: a shorter strip of goods.",
+  "Pass It On: the results show which peoples everybody had. On a phone, once you are out, you see how many cabbages the others have left.",
+  "Wet Paint: everybody has their own colour in the results. Tips no longer lie on a button in a small window."
+ ],
+ "server": "0.5.3",
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-android.apk",
+  "size": 82374973,
+  "sha256": "56c62bab99b6ee23f6771d677636c86c10afbb4e4af50377382ad6d23ca1413a"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-windows.zip",
+  "size": 95732821,
+  "sha256": "03b7b3f1c2b1ade06ebbe8e692fa4100cfea0a07e1906ca4ffbd401d0e48e170"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-linux.tar.xz",
+  "size": 73953064,
+  "sha256": "564ed4b8e87d38784da17d7d4f9c4c7bfc712a31b4ec50d4621cb7ea6330c06c"
+ }
+}
