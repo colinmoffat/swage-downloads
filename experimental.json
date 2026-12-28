@@ -1,27 +1,25 @@
 {
- "version": "0.5.15",
+ "version": "0.5.16",
  "day": "2026-12-28",
  "news": [
-  "Points tables show how everybody stands. In Hot Rock and five of the games you can start your own from, every opponent only had a dash",
-  "Coloured words, news and prices can be read on every background",
-  "News no longer lies on top of numbers, or on what your teammates point at",
-  "The first steps in House Rules show you a stone worth fetching",
-  "The small map shows the last change of the land"
+  "Every match after the first starts sooner.",
+  "The hint card's words stay clear of its frame, and the longest hints are shorter.",
+  "Shops with wide rows no longer use up a little more memory with every match."
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-android.apk",
-  "size": 83934732,
-  "sha256": "6929b0daf4863390bb20724da758fe5ce431bf0e6a2fc580be41bf0469b5e4ab"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-android.apk",
+  "size": 83938828,
+  "sha256": "32277ca08e391682d843e083a033fcc5c20489cb2bee009dda85b2a66f1c2928"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-windows.zip",
-  "size": 97535809,
-  "sha256": "77e2f47df77da1e0cad0020e9630a410faf7cf34210624d44ec0905fe780c3a5"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-windows.zip",
+  "size": 97535578,
+  "sha256": "242a1e19ec0f123b7e6c25bb908719631117e8582188989fc2bc488a4218c3bc"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-linux.tar.xz",
-  "size": 75227916,
-  "sha256": "9bbac4025c478314b96523d70a2c1371d9067ebdcf203026b7558f824b3998de"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-linux.tar.xz",
+  "size": 75237100,
+  "sha256": "a97a5761a0d3a833220e1018055d09d1fd6a10afa58a54affea677b91572600f"
  }
 }

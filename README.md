@@ -52,27 +52,25 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.15
+### Experimental: Swage 0.5.16
 28 December 2026
 
 **Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.15 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-android.apk)
+#### [Get Swage 0.5.16 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-android.apk)
 84 MB
 
-#### [Get Swage 0.5.15 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-windows.zip)
+#### [Get Swage 0.5.16 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-windows.zip)
 98 MB
 
-#### [Get Swage 0.5.15 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.15/Swage-0.5.15-linux.tar.xz)
+#### [Get Swage 0.5.16 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-linux.tar.xz)
 75 MB
 
 New in it:
-- Points tables show how everybody stands. In Hot Rock and five of the games you can start your own from, every opponent only had a dash
-- Coloured words, news and prices can be read on every background
-- News no longer lies on top of numbers, or on what your teammates point at
-- The first steps in House Rules show you a stone worth fetching
-- The small map shows the last change of the land
+- Every match after the first starts sooner.
+- The hint card's words stay clear of its frame, and the longest hints are shorter.
+- Shops with wide rows no longer use up a little more memory with every match.
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
