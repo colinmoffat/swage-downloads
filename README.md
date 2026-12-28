@@ -52,29 +52,27 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.9
-27 December 2026
+### Experimental: Swage 0.5.10
+28 December 2026
 
 **Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.9 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.9/Swage-0.5.9-android.apk)
+#### [Get Swage 0.5.10 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-android.apk)
 82 MB
 
-#### [Get Swage 0.5.9 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.9/Swage-0.5.9-windows.zip)
-95 MB
+#### [Get Swage 0.5.10 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-windows.zip)
+96 MB
 
-#### [Get Swage 0.5.9 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.9/Swage-0.5.9-linux.tar.xz)
+#### [Get Swage 0.5.10 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-linux.tar.xz)
 74 MB
 
 New in it:
-- Even Keel: fighters stay on the rafts, nobody can attack the bench, and long fights speed up until somebody wins
-- The Long Way Round: a warning when the bread runs low, and at the end you see who ate the last loaf and who let them past
-- Goat on Seven, Friends in High Places, Thin Crust, House Rules, Ring for Trouble and Wet Paint show in the middle of a match how you stand, and end with a table of numbers
-- Goat on Seven: Trade has one button for each swap that brings what you lack
-- Thin Crust: a flame beside a name means your Ember would push that one into the lava
-- On a PC the help of a button no longer lies behind a panel
-- What the Tide Brought: a cart that was shut in completely comes out again
+- New game: Pass It On, a tower defense against each other. Build your maze, and send creatures into everybody else's garden. Alone against bots or on one Wi-Fi.
+- If your connection stalls you get your own seat back by yourself, and a quiet note says how long it is kept.
+- Tablets: the interface leaves much more of the field free.
+- The guide in 15 games points at the exact button or square.
+- Repaired: after a lost connection, starting another game could close Swage. The row of games on the title no longer jumps back while you look through it. Even Keel: fighters can always climb across to the other raft.
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.

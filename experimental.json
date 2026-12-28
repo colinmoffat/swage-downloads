@@ -1,29 +1,27 @@
 {
- "version": "0.5.9",
- "day": "2026-12-27",
+ "version": "0.5.10",
+ "day": "2026-12-28",
  "news": [
-  "Even Keel: fighters stay on the rafts, nobody can attack the bench, and long fights speed up until somebody wins",
-  "The Long Way Round: a warning when the bread runs low, and at the end you see who ate the last loaf and who let them past",
-  "Goat on Seven, Friends in High Places, Thin Crust, House Rules, Ring for Trouble and Wet Paint show in the middle of a match how you stand, and end with a table of numbers",
-  "Goat on Seven: Trade has one button for each swap that brings what you lack",
-  "Thin Crust: a flame beside a name means your Ember would push that one into the lava",
-  "On a PC the help of a button no longer lies behind a panel",
-  "What the Tide Brought: a cart that was shut in completely comes out again"
+  "New game: Pass It On, a tower defense against each other. Build your maze, and send creatures into everybody else's garden. Alone against bots or on one Wi-Fi.",
+  "If your connection stalls you get your own seat back by yourself, and a quiet note says how long it is kept.",
+  "Tablets: the interface leaves much more of the field free.",
+  "The guide in 15 games points at the exact button or square.",
+  "Repaired: after a lost connection, starting another game could close Swage. The row of games on the title no longer jumps back while you look through it. Even Keel: fighters can always climb across to the other raft."
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.9/Swage-0.5.9-android.apk",
-  "size": 82049798,
-  "sha256": "3a82b134c8dadec2a42b583917373572998e991dac94ad3cb4efd6d248f875ad"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-android.apk",
+  "size": 82353789,
+  "sha256": "6c1b3cbc7235f050ad9f03069e142224acb1b79ee4206692714893602497df4a"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.9/Swage-0.5.9-windows.zip",
-  "size": 95383260,
-  "sha256": "c6dcfef8f01d46df5711056130a04a1ec4edc360b650bbbe9dee5ad6b48e21ab"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-windows.zip",
+  "size": 95714002,
+  "sha256": "c191f46f583de8c0bbe1dc071fffc310792a2cf729494d5daf8e09550c4379f7"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.9/Swage-0.5.9-linux.tar.xz",
-  "size": 73650388,
-  "sha256": "85c66be3f73dff926bca312bc41f3f6d01d2db71bb0c7903d01fac2a0630b3ab"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-linux.tar.xz",
+  "size": 73937328,
+  "sha256": "8b7747d07f99333a6a1730792ddd3d39c2dbf80a93fd8894d62e9faf54a92e36"
  }
 }
