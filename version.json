@@ -1,0 +1,27 @@
+{
+ "version": "0.5.14",
+ "day": "2026-12-28",
+ "news": [
+  "Groundswell: gentle opponents now really leave your home alone for the first two minutes",
+  "When several teammates point at the same place, you can read all of them",
+  "The Long Table: buttons that do nothing during a battle are gone while it lasts",
+  "On a phone the hint card is as low as before, and Orders has a sign of its own",
+  "Music and ambience set their volume only when it changes, which makes a very rare crash rarer"
+ ],
+ "server": "0.5.3",
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-android.apk",
+  "size": 83926540,
+  "sha256": "b9c11471a08a462245d68911505d9c1990d983a5581aef5c82a313fbe71fa58d"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-windows.zip",
+  "size": 97527964,
+  "sha256": "013b65de3590a58831ffb59fe25e3c97bb48a8acac59598eb31f82ee6c042848"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-linux.tar.xz",
+  "size": 75159616,
+  "sha256": "0690872d45be33c55d3c06cfb2ac3579dd8ef85a19fd9b478a058cffee9b8653"
+ }
+}
