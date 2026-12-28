@@ -1,27 +1,27 @@
 {
- "version": "0.5.13",
+ "version": "0.5.14",
  "day": "2026-12-28",
  "news": [
-  "Groundswell, rebuilt: four peoples, soldiers whose upgrades fork, ten heroes with talents and gear that joins into better gear",
-  "The Long Way Round, rebuilt: nine guilds with 36 towers, waves drawn anew for every match, eleven bosses, four maps, Trials and Endless",
-  "Even Keel, rebuilt: 48 fighters in twelve families, tackle that joins, a raft that grows, charts that bend a rule, weather",
-  "The Long Table: a battle shows who fights and how many are left on each side",
-  "Phones: hints and choices keep off the frame and the build squares. Online the games are still those of 0.5.3"
+  "Groundswell: gentle opponents now really leave your home alone for the first two minutes",
+  "When several teammates point at the same place, you can read all of them",
+  "The Long Table: buttons that do nothing during a battle are gone while it lasts",
+  "On a phone the hint card is as low as before, and Orders has a sign of its own",
+  "Music and ambience set their volume only when it changes, which makes a very rare crash rarer"
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.13/Swage-0.5.13-android.apk",
-  "size": 83922444,
-  "sha256": "75b369e6d2785c17e7f50419b7d4ebb78a8683e6038809446a61992f0d8f10f5"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-android.apk",
+  "size": 83926540,
+  "sha256": "b9c11471a08a462245d68911505d9c1990d983a5581aef5c82a313fbe71fa58d"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.13/Swage-0.5.13-windows.zip",
-  "size": 97525218,
-  "sha256": "90e0a630c4f5101fccd87f748f03d4c573bd47b6d80f5006f6573eb92c88264a"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-windows.zip",
+  "size": 97527964,
+  "sha256": "013b65de3590a58831ffb59fe25e3c97bb48a8acac59598eb31f82ee6c042848"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.13/Swage-0.5.13-linux.tar.xz",
-  "size": 75150340,
-  "sha256": "3050d4bc39f5b762a059cf6546322b3d8b3437882518dfb52e04923b16d495d0"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-linux.tar.xz",
+  "size": 75159616,
+  "sha256": "0690872d45be33c55d3c06cfb2ac3579dd8ef85a19fd9b478a058cffee9b8653"
  }
 }

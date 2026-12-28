@@ -52,27 +52,27 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.13
+### Experimental: Swage 0.5.14
 28 December 2026
 
 **Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.13 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.13/Swage-0.5.13-android.apk)
+#### [Get Swage 0.5.14 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-android.apk)
 84 MB
 
-#### [Get Swage 0.5.13 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.13/Swage-0.5.13-windows.zip)
+#### [Get Swage 0.5.14 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-windows.zip)
 98 MB
 
-#### [Get Swage 0.5.13 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.13/Swage-0.5.13-linux.tar.xz)
+#### [Get Swage 0.5.14 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.14/Swage-0.5.14-linux.tar.xz)
 75 MB
 
 New in it:
-- Groundswell, rebuilt: four peoples, soldiers whose upgrades fork, ten heroes with talents and gear that joins into better gear
-- The Long Way Round, rebuilt: nine guilds with 36 towers, waves drawn anew for every match, eleven bosses, four maps, Trials and Endless
-- Even Keel, rebuilt: 48 fighters in twelve families, tackle that joins, a raft that grows, charts that bend a rule, weather
-- The Long Table: a battle shows who fights and how many are left on each side
-- Phones: hints and choices keep off the frame and the build squares. Online the games are still those of 0.5.3
+- Groundswell: gentle opponents now really leave your home alone for the first two minutes
+- When several teammates point at the same place, you can read all of them
+- The Long Table: buttons that do nothing during a battle are gone while it lasts
+- On a phone the hint card is as low as before, and Orders has a sign of its own
+- Music and ambience set their volume only when it changes, which makes a very rare crash rarer
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
