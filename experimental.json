@@ -1,27 +1,26 @@
 {
- "version": "0.5.11",
+ "version": "0.5.12",
  "day": "2026-12-28",
  "news": [
-  "Repaired: leaving a match while it is still loading could close Swage. So could a few rare moments in the editor and in photo mode.",
-  "Friends in High Places on a phone: the three wishes to your patron are one tap away.",
-  "House Rules on a PC: the rules in play no longer cover your yard. The Long Table on a phone: a shorter strip of goods.",
-  "Pass It On: the results show which peoples everybody had. On a phone, once you are out, you see how many cabbages the others have left.",
-  "Wet Paint: everybody has their own colour in the results. Tips no longer lie on a button in a small window."
+  "On a phone, an open side panel is always on top. In The Long Table a tap on Ways to win could end your turn.",
+  "Damage numbers no longer pile up: small hits add up into one number, and numbers keep apart.",
+  "Pass It On: the Send panel is a third as wide, so you see more of your garden.",
+  "The Long Table on a phone: the button for trade is called Trade, as the guide says."
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-android.apk",
-  "size": 82374973,
-  "sha256": "56c62bab99b6ee23f6771d677636c86c10afbb4e4af50377382ad6d23ca1413a"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-android.apk",
+  "size": 82408083,
+  "sha256": "0eff6591703e080d6a57abce12d72e210c0c5b7f1f7a779a4f3dc39bff50f472"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-windows.zip",
-  "size": 95732821,
-  "sha256": "03b7b3f1c2b1ade06ebbe8e692fa4100cfea0a07e1906ca4ffbd401d0e48e170"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-windows.zip",
+  "size": 95764987,
+  "sha256": "5aaad76db1eb7e71e76de2bf9f04f35031893698203efc45eca5b09ba4c46041"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-linux.tar.xz",
-  "size": 73953064,
-  "sha256": "564ed4b8e87d38784da17d7d4f9c4c7bfc712a31b4ec50d4621cb7ea6330c06c"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-linux.tar.xz",
+  "size": 73979352,
+  "sha256": "00fdb121668782cbb1bf1a52ad62d9969496b23be68f3303c5036590486a97c5"
  }
 }

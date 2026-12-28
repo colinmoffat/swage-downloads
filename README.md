@@ -52,27 +52,26 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.11
+### Experimental: Swage 0.5.12
 28 December 2026
 
 **Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.11 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-android.apk)
+#### [Get Swage 0.5.12 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-android.apk)
 82 MB
 
-#### [Get Swage 0.5.11 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-windows.zip)
+#### [Get Swage 0.5.12 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-windows.zip)
 96 MB
 
-#### [Get Swage 0.5.11 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-linux.tar.xz)
+#### [Get Swage 0.5.12 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.12/Swage-0.5.12-linux.tar.xz)
 74 MB
 
 New in it:
-- Repaired: leaving a match while it is still loading could close Swage. So could a few rare moments in the editor and in photo mode.
-- Friends in High Places on a phone: the three wishes to your patron are one tap away.
-- House Rules on a PC: the rules in play no longer cover your yard. The Long Table on a phone: a shorter strip of goods.
-- Pass It On: the results show which peoples everybody had. On a phone, once you are out, you see how many cabbages the others have left.
-- Wet Paint: everybody has their own colour in the results. Tips no longer lie on a button in a small window.
+- On a phone, an open side panel is always on top. In The Long Table a tap on Ways to win could end your turn.
+- Damage numbers no longer pile up: small hits add up into one number, and numbers keep apart.
+- Pass It On: the Send panel is a third as wide, so you see more of your garden.
+- The Long Table on a phone: the button for trade is called Trade, as the guide says.
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
