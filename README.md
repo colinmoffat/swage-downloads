@@ -52,27 +52,27 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.10
+### Experimental: Swage 0.5.11
 28 December 2026
 
 **Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.10 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-android.apk)
+#### [Get Swage 0.5.11 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-android.apk)
 82 MB
 
-#### [Get Swage 0.5.10 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-windows.zip)
+#### [Get Swage 0.5.11 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-windows.zip)
 96 MB
 
-#### [Get Swage 0.5.10 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-linux.tar.xz)
+#### [Get Swage 0.5.11 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-linux.tar.xz)
 74 MB
 
 New in it:
-- New game: Pass It On, a tower defense against each other. Build your maze, and send creatures into everybody else's garden. Alone against bots or on one Wi-Fi.
-- If your connection stalls you get your own seat back by yourself, and a quiet note says how long it is kept.
-- Tablets: the interface leaves much more of the field free.
-- The guide in 15 games points at the exact button or square.
-- Repaired: after a lost connection, starting another game could close Swage. The row of games on the title no longer jumps back while you look through it. Even Keel: fighters can always climb across to the other raft.
+- Repaired: leaving a match while it is still loading could close Swage. So could a few rare moments in the editor and in photo mode.
+- Friends in High Places on a phone: the three wishes to your patron are one tap away.
+- House Rules on a PC: the rules in play no longer cover your yard. The Long Table on a phone: a shorter strip of goods.
+- Pass It On: the results show which peoples everybody had. On a phone, once you are out, you see how many cabbages the others have left.
+- Wet Paint: everybody has their own colour in the results. Tips no longer lie on a button in a small window.
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.

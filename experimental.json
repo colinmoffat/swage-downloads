@@ -1,27 +1,27 @@
 {
- "version": "0.5.10",
+ "version": "0.5.11",
  "day": "2026-12-28",
  "news": [
-  "New game: Pass It On, a tower defense against each other. Build your maze, and send creatures into everybody else's garden. Alone against bots or on one Wi-Fi.",
-  "If your connection stalls you get your own seat back by yourself, and a quiet note says how long it is kept.",
-  "Tablets: the interface leaves much more of the field free.",
-  "The guide in 15 games points at the exact button or square.",
-  "Repaired: after a lost connection, starting another game could close Swage. The row of games on the title no longer jumps back while you look through it. Even Keel: fighters can always climb across to the other raft."
+  "Repaired: leaving a match while it is still loading could close Swage. So could a few rare moments in the editor and in photo mode.",
+  "Friends in High Places on a phone: the three wishes to your patron are one tap away.",
+  "House Rules on a PC: the rules in play no longer cover your yard. The Long Table on a phone: a shorter strip of goods.",
+  "Pass It On: the results show which peoples everybody had. On a phone, once you are out, you see how many cabbages the others have left.",
+  "Wet Paint: everybody has their own colour in the results. Tips no longer lie on a button in a small window."
  ],
  "server": "0.5.3",
  "android": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-android.apk",
-  "size": 82353789,
-  "sha256": "6c1b3cbc7235f050ad9f03069e142224acb1b79ee4206692714893602497df4a"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-android.apk",
+  "size": 82374973,
+  "sha256": "56c62bab99b6ee23f6771d677636c86c10afbb4e4af50377382ad6d23ca1413a"
  },
  "windows": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-windows.zip",
-  "size": 95714002,
-  "sha256": "c191f46f583de8c0bbe1dc071fffc310792a2cf729494d5daf8e09550c4379f7"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-windows.zip",
+  "size": 95732821,
+  "sha256": "03b7b3f1c2b1ade06ebbe8e692fa4100cfea0a07e1906ca4ffbd401d0e48e170"
  },
  "linux": {
-  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.10/Swage-0.5.10-linux.tar.xz",
-  "size": 73937328,
-  "sha256": "8b7747d07f99333a6a1730792ddd3d39c2dbf80a93fd8894d62e9faf54a92e36"
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.11/Swage-0.5.11-linux.tar.xz",
+  "size": 73953064,
+  "sha256": "564ed4b8e87d38784da17d7d4f9c4c7bfc712a31b4ec50d4621cb7ea6330c06c"
  }
 }
