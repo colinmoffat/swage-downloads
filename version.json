@@ -1,0 +1,27 @@
+{
+ "version": "0.6.1",
+ "day": "2026-12-29",
+ "news": [
+  "Groundswell, new from the ground up: four peoples, soldiers that upgrade along forking paths, ten heroes with talents and gear, and camps to clear",
+  "The Long Way Round, much bigger: nine guilds, 36 towers with two finishes each, fittings, eleven bosses, four maps, Trials and Endless",
+  "Even Keel, much bigger: 48 fighters in twelve families, tackle to join, a raft that grows, charts and weather",
+  "New: Pass It On, tower defense against each other",
+  "To play online, everybody needs this version"
+ ],
+ "server": "0.6.1",
+ "android": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.6.1/Swage-0.6.1-android.apk",
+  "size": 83938828,
+  "sha256": "87b5602db90a2c0539f07ccab7cee4c87af96f3487bb2b39267e278aa1e7ade8"
+ },
+ "windows": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.6.1/Swage-0.6.1-windows.zip",
+  "size": 95804866,
+  "sha256": "cd52cd95ccb1faf40e3c7df7693bf5a9068e1c81d0a3af1e1ef756898589d6c3"
+ },
+ "linux": {
+  "file": "https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.6.1/Swage-0.6.1-linux.tar.xz",
+  "size": 75193844,
+  "sha256": "313415b23a66de3580bac72505dfa3de6a0a3a3f6f81f41177ebee650fb7ce08"
+ }
+}
