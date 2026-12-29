@@ -52,25 +52,27 @@ After that Swage tells you on its title screen when there is a new version.
 
 ---
 
-### Experimental: Swage 0.5.16
-28 December 2026
+### Experimental: Swage 0.6.1
+29 December 2026
 
-**Newer and less tested, so things may be broken.** Online play works with it: it plays together with the stable version. On the same Wi-Fi everybody needs the same version.
+**Newer and less tested, so things may be broken. Online play does not work with it yet**, because it needs the next server. On the same Wi-Fi everybody needs the same version.
 
 Going back: Android does not put an older version over a newer one. You keep the experimental one until a newer stable one is out, or you uninstall Swage first, and your settings, results, saved matches and the games you made go with it. On a computer you can go back to the stable one at any time.
 
-#### [Get Swage 0.5.16 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-android.apk)
+#### [Get Swage 0.6.1 for Android](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.6.1/Swage-0.6.1-android.apk)
 84 MB
 
-#### [Get Swage 0.5.16 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-windows.zip)
-98 MB
+#### [Get Swage 0.6.1 for Windows](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.6.1/Swage-0.6.1-windows.zip)
+96 MB
 
-#### [Get Swage 0.5.16 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.5.16/Swage-0.5.16-linux.tar.xz)
+#### [Get Swage 0.6.1 for Linux](https://raw.githubusercontent.com/colinmoffat/swage-downloads/v0.6.1/Swage-0.6.1-linux.tar.xz)
 75 MB
 
 New in it:
-- Every match after the first starts sooner.
-- The hint card's words stay clear of its frame, and the longest hints are shorter.
-- Shops with wide rows no longer use up a little more memory with every match.
+- Groundswell, new from the ground up: four peoples, soldiers that upgrade along forking paths, ten heroes with talents and gear, and camps to clear
+- The Long Way Round, much bigger: nine guilds, 36 towers with two finishes each, fittings, eleven bosses, four maps, Trials and Endless
+- Even Keel, much bigger: 48 fighters in twelve families, tackle to join, a raft that grows, charts and weather
+- New: Pass It On, tower defense against each other
+- To play online, everybody needs this version
 
 Swage offers versions like this one by itself only with "Experimental versions" turned on, under Settings, Look.
